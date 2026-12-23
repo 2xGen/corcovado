@@ -12,6 +12,11 @@ const animals = {
   silkyAnteater: { name: 'Silky anteater', note: 'Tiny, nocturnal and easy to miss high in the trees.' },
   puma: { name: 'Puma', note: 'Pumas are elusive. A sighting is rare, even on a guided walk.' },
   whales: { name: 'Humpback whales', note: 'A seasonal sighting in Pacific waters off the Osa Peninsula, not a park-trail encounter.' },
+  seaTurtle: { name: 'Sea turtles', note: 'Hawksbill, green and olive ridley turtles are recorded in these southern Pacific waters.' },
+  reefShark: { name: 'Reef sharks', note: 'Whitetip reef sharks rest on the reef around Caño Island.' },
+  ray: { name: 'Rays', note: 'Leopard round rays are resident in the reserve’s marine area.' },
+  tropicalFish: { name: 'Tropical fish', note: 'Reef fish such as yellowfin surgeonfish live around the island’s coral platforms.' },
+  dolphin: { name: 'Dolphins', note: 'Pantropical spotted dolphins are often seen from the boat around Isla del Caño.' },
 };
 
 const galleries = {
@@ -26,9 +31,9 @@ const galleries = {
     keys: ['wildlife', 'squirrelMonkeys', 'macaws'],
   },
   cano: {
-    title: 'Wildlife offshore',
-    intro: 'You may spot whales during the crossing in season. A snorkel trip isn’t a dedicated whale-watching tour.',
-    keys: ['whales'],
+    title: 'Wildlife field guide',
+    intro: 'Look for reef wildlife while snorkeling, and watch the boat journey for dolphins and seasonal humpback whales. Sightings are never guaranteed.',
+    keys: ['seaTurtle', 'reefShark', 'ray', 'tropicalFish', 'dolphin', 'whales'],
   },
 } as const satisfies Record<string, { title: string; intro: string; keys: readonly (keyof typeof animals)[] }>;
 

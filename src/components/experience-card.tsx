@@ -6,6 +6,7 @@ import { catalogRating } from '@/lib/catalog-filters';
 import { images } from '@/lib/images';
 import { bases, isMarineOnly, lengths, stations } from '@/lib/planner';
 import { isAttributedTourUrl } from '@/lib/tour-booking';
+import { affiliateNote } from '@/lib/disclosure';
 import { durationText } from '@/lib/tour-display';
 import { listingFacts } from '@/lib/tour-facts';
 import type { TourCardVariant } from '@/lib/tour-events';
@@ -168,5 +169,5 @@ export function TourCollection({ entries, variant = 'grid', titleTag, placement,
 }
 
 export function AffiliateNote() {
-  return <p className="affiliate-note">We may earn a commission if you book through Viator at no extra cost to you. Tour operators run the experiences; check exact dates, prices and inclusions on the booking site.</p>;
+  return <p className="affiliate-note">{affiliateNote}</p>;
 }

@@ -59,7 +59,7 @@
     "id": "sierpe-osa-package", "viatorCode": "290671P5", "title": "Four days in Drake Bay, Corcovado and Caño", "origin": "sierpe", "stations": ["sirena", "cano-island"], "length": "multi", "nightsInPark": 0, "sleep": "Drake Bay lodging, not a night inside the park", "approach": "Package with Sierpe pickup or Drake Bay airport option", "focus": ["family", "wildlife", "convenience"], "image": "cano",
     "description": "Pair a Sirena visit with a separate Caño Island outing and lodging in Drake Bay. The appeal is bundling the two destinations, not staying inside Corcovado.",
     "confirm": "Pickup variant, room and age fit, snorkeling requirements, minimum group and permit inclusions.",
-    "supplier": null, "price": { "amount": 815, "source": "https://corcovadonationalpark.tours/tours/4-day-family-jungle-snorkel-trip-corcovado-cano-island", "checked": "2026-12-22" },
+    "supplier": "Sukia Travel", "price": { "amount": 815, "source": "https://corcovadonationalpark.tours/tours/4-day-family-jungle-snorkel-trip-corcovado-cano-island", "checked": "2026-12-22" },
     "url": "https://www.viator.com/tours/Sierpe/4-Days-Drake-bay-Cano-Island-and-Corcovado-tour-package/d51432-290671P5"
   },
   {

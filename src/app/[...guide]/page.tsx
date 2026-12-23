@@ -16,7 +16,7 @@ type Props = { params: Promise<{ guide: string[] }> };
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return guides.filter(({ path }) => path !== '/stations/sirena' && path !== '/stations/san-pedrillo' && path !== '/stations/sirena-vs-san-pedrillo' && path !== '/from/drake-bay' && path !== '/from/puerto-jimenez' && path !== '/from/sierpe' && path !== '/from/uvita').map(({ path }) => ({ guide: path.split('/').filter(Boolean) }));
+  return guides.filter(({ path }) => path !== '/stations/sirena' && path !== '/stations/san-pedrillo' && path !== '/stations/sirena-vs-san-pedrillo' && path !== '/from/drake-bay' && path !== '/from/puerto-jimenez' && path !== '/from/sierpe' && path !== '/from/uvita' && path !== '/permits-and-guides' && path !== '/cano-island').map(({ path }) => ({ guide: path.split('/').filter(Boolean) }));
 }
 
 async function findGuide(params: Props['params']) {

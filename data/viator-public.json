@@ -1,5 +1,5 @@
 {
-  "importedAt": "2026-12-23T09:21:42.406Z",
+  "importedAt": "2026-12-23T13:49:23.494Z",
   "products": {
     "46340P1": {
       "productCode": "46340P1",
@@ -170,58 +170,132 @@
     "245350P1": {
       "productCode": "245350P1",
       "productUrl": "https://www.viator.com/tours/Drake-Bay/Tour-de-2-Dias-en-Corcovado-Estaciones-Sirena-y-San-Pedrillo/d762-245350P1?mcid=42383&pid=P00276441&medium=api&api_version=2.0",
-      "duration": { "fromMinutes": 2880, "toMinutes": 2880 },
+      "duration": {
+        "fromMinutes": 2880,
+        "toMinutes": 2880
+      },
       "fromPrice": null,
-      "rating": { "score": 4.8533335, "count": 225 }
+      "rating": {
+        "score": 4.8533335,
+        "count": 225
+      }
     },
     "412886P2": {
       "productCode": "412886P2",
       "productUrl": "https://www.viator.com/tours/Central-Pacific/Corcovado-National-Park-San-Pedrillo-Station-from-Uvita/d4139-412886P2?mcid=42383&pid=P00276441&medium=api&api_version=2.0",
-      "duration": { "fromMinutes": 480, "toMinutes": 480 },
+      "duration": {
+        "fromMinutes": 480,
+        "toMinutes": 480
+      },
       "fromPrice": null,
-      "rating": { "score": 4.8, "count": 65 }
+      "rating": {
+        "score": 4.8,
+        "count": 65
+      }
     },
     "364476P5": {
       "productCode": "364476P5",
       "productUrl": "https://www.viator.com/tours/Central-Pacific/Full-Day-Tour-in-Corcovado-National-Park/d4139-364476P5?mcid=42383&pid=P00276441&medium=api&api_version=2.0",
-      "duration": { "fromMinutes": 480, "toMinutes": 480 },
+      "duration": {
+        "fromMinutes": 480,
+        "toMinutes": 480
+      },
       "fromPrice": null,
-      "rating": { "score": 5, "count": 16 }
+      "rating": {
+        "score": 5,
+        "count": 16
+      }
     },
     "5606772P6": {
       "productCode": "5606772P6",
       "productUrl": "https://www.viator.com/tours/Playa-Hermosa/Corcovado-National-Park-Tour-Whale-Watching-and-San-Pedrillo/d24946-5606772P6?mcid=42383&pid=P00276441&medium=api&api_version=2.0",
-      "duration": { "fromMinutes": 420, "toMinutes": 420 },
+      "duration": {
+        "fromMinutes": 420,
+        "toMinutes": 420
+      },
       "fromPrice": null,
-      "rating": { "score": 4.2, "count": 5 }
+      "rating": {
+        "score": 4.2,
+        "count": 5
+      }
     },
     "245350P6": {
       "productCode": "245350P6",
       "productUrl": "https://www.viator.com/tours/Drake-Bay/2-Day-Corcovad-Tour-of-the-San-Pedrillo-Wild-Expedition/d762-245350P6?mcid=42383&pid=P00276441&medium=api&api_version=2.0",
-      "duration": { "fromMinutes": 2880, "toMinutes": 2880 },
+      "duration": {
+        "fromMinutes": 2880,
+        "toMinutes": 2880
+      },
       "fromPrice": null,
-      "rating": { "score": 4.3333335, "count": 3 }
+      "rating": {
+        "score": 4.3333335,
+        "count": 3
+      }
     },
     "5492748P2": {
       "productCode": "5492748P2",
       "productUrl": "https://www.viator.com/tours/Central-Pacific/Hike-in-Corcovado-National-Park/d4139-5492748P2?mcid=42383&pid=P00276441&medium=api&api_version=2.0",
-      "duration": { "fromMinutes": 480, "toMinutes": 480 },
+      "duration": {
+        "fromMinutes": 480,
+        "toMinutes": 480
+      },
       "fromPrice": null,
-      "rating": { "score": 5, "count": 2 }
+      "rating": {
+        "score": 5,
+        "count": 2
+      }
     },
     "5622971P4": {
       "productCode": "5622971P4",
       "productUrl": "https://www.viator.com/tours/Central-Pacific/Tour-de-un-dia-al-Parque-Nacional-Corcovado-desde-Uvita/d4139-5622971P4?mcid=42383&pid=P00276441&medium=api&api_version=2.0",
-      "duration": { "fromMinutes": 480, "toMinutes": 480 },
+      "duration": {
+        "fromMinutes": 480,
+        "toMinutes": 480
+      },
       "fromPrice": null,
-      "rating": { "score": 4.230769, "count": 13 }
+      "rating": {
+        "score": 4.230769,
+        "count": 13
+      }
     },
     "5622971P7": {
       "productCode": "5622971P7",
       "productUrl": "https://www.viator.com/tours/Central-Pacific/Cano-Island-Snorkeling-Tour-From-Uvita/d4139-5622971P7?mcid=42383&pid=P00276441&medium=api&api_version=2.0",
-      "duration": { "fromMinutes": 420, "toMinutes": 420 },
+      "duration": {
+        "fromMinutes": 420,
+        "toMinutes": 420
+      },
       "fromPrice": null,
-      "rating": { "score": 4.642857, "count": 14 }
+      "rating": {
+        "score": 4.642857,
+        "count": 14
+      }
+    },
+    "302052P1": {
+      "productCode": "302052P1",
+      "productUrl": "https://www.viator.com/tours/Drake-Bay/Snorkeling-Tour-in-Cano-Island-with-Lunch/d762-302052P1?mcid=42383&pid=P00276441&medium=api&api_version=2.0",
+      "duration": {
+        "fromMinutes": 360,
+        "toMinutes": 360
+      },
+      "fromPrice": null,
+      "rating": {
+        "score": 4.816964,
+        "count": 224
+      }
+    },
+    "290671P5": {
+      "productCode": "290671P5",
+      "productUrl": "https://www.viator.com/tours/Sierpe/4-Days-Drake-bay-Cano-Island-and-Corcovado-tour-package/d51432-290671P5?mcid=42383&pid=P00276441&medium=api&api_version=2.0",
+      "duration": {
+        "fromMinutes": 5760,
+        "toMinutes": 5760
+      },
+      "fromPrice": null,
+      "rating": {
+        "score": 4.962963,
+        "count": 27
+      }
     }
   }
 }

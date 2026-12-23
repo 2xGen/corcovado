@@ -21,3 +21,8 @@ puma.webp                          puma.jpg
 silky-anteater.webp                silky anteater.jpg
 squirrel-monkeys.webp              squirrel monkeys.jpg
 white-faced-capuchin.webp          white-faced capuchin.jpg
+hawksbill-turtle.webp              hawksbill-turtle.jpg (Diego Delso, CC BY-SA 4.0, Wikimedia Commons: File:Tortuga carey (Eretmochelys imbricata), mar Rojo, Egipto, 2023-04-15, DD 18.jpg; resized and converted to WebP)
+whitetip-reef-shark.webp           whitetip-reef-shark.jpg (David Burdick, NOAA Coral Kingdom Collection, public domain, Wikimedia Commons: File:Triaenodon obesus whitetip reef shark.JPG; resized and converted to WebP)
+leopard-round-ray.webp             leopard-round-ray.jpg (Laszlo Ilyes, CC BY 2.0, Wikimedia Commons: File:Urobatis pardalis.jpg; resized and converted to WebP)
+yellowfin-surgeonfish.webp         yellowfin-surgeonfish.jpg (Rickard Zerpe, CC BY 2.0, Wikimedia Commons: File:Yellowfin surgeonfish (Acanthurus xanthopterus) (cropped).jpg; resized and converted to WebP)
+spotted-dolphin.webp               spotted-dolphin-osa.jpg (T. R. Shankar Raman, CC BY-SA 4.0, Wikimedia Commons: File:Pacific spotted dolphin Costa Rica.JPG; resized and converted to WebP)

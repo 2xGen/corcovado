@@ -80,7 +80,8 @@ test('all selected listings keep tracked booking links without publishing suppli
   const { products } = JSON.parse(await readFile(new URL('../data/viator-public.json', import.meta.url), 'utf8'));
   const codes = ['46340P1', '46340P2', '46340P3', '245350P2', '5681497P2', '384250P1', '370064P1',
     '324609P1', '46340P8', '46340P7', '473756P5', '86152P1', '86152P18',
-    '245350P1', '412886P2', '364476P5', '5606772P6', '245350P6', '5492748P2', '5622971P4', '5622971P7'];
+    '245350P1', '412886P2', '364476P5', '5606772P6', '245350P6', '5492748P2', '5622971P4', '5622971P7',
+    '302052P1', '290671P5'];
 
   for (const code of codes) {
     const entry = catalog.find(({ viatorCode }) => viatorCode === code);

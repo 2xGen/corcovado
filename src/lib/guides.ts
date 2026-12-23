@@ -410,9 +410,9 @@ export const guides: Guide[] = [
     slug: 'cano-island',
     path: '/cano-island',
     category: 'Marine reserve',
-    title: 'Caño Island snorkeling and diving trips',
+    title: 'Caño Island Snorkeling & Tours',
     summary:
-      'Isla del Caño is a separate biological reserve off the Osa Peninsula, not a Corcovado station. Plan it as a day on the water with its own reservation and conditions.',
+      'Discover Caño Island snorkeling tours in Costa Rica. Compare excursions from Drake Bay and Uvita, explore marine wildlife and plan your island adventure.',
     image: 'cano',
     facts: [
       { label: 'Protected area', value: 'Isla del Caño Biological Reserve' },
@@ -439,15 +439,15 @@ export const guides: Guide[] = [
         url: 'https://www.sinac.go.cr/ES/ac/acosa/Paginas/IsladelCa%C3%B1o.aspx',
       },
     ],
-    related: ['drake-bay', 'sierpe', 'permits'],
+    related: ['drake-bay', 'uvita', 'sierpe', 'permits'],
   },
   {
     slug: 'permits',
     path: '/permits-and-guides',
     category: 'Park logistics',
-    title: 'Corcovado National Park permits and guides',
+    title: 'Corcovado National Park Permits, Entrance Fees & Guides',
     summary:
-      'A place on a tour, entry to the park and a Sirena bed are different confirmations. Know which one you’re paying for, who arranges the others and which sector your booking covers.',
+      'Learn how to visit Corcovado National Park, including entrance fees, permits, guide requirements, official reservations and Sirena overnight bookings.',
     image: 'forest',
     facts: [
       { label: 'Park entry authority', value: 'SINAC / Osa Conservation Area (ACOSA)' },

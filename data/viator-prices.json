@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T10:32:40.296Z",
+  "checkedAt": "2026-12-23T13:51:45.340Z",
   "prices": {
     "46340P1": {
       "amount": 110,
@@ -33,6 +33,16 @@
     },
     "245350P1": {
       "amount": 399,
+      "currency": "USD",
+      "unit": "person"
+    },
+    "290671P5": {
+      "amount": 815,
+      "currency": "USD",
+      "unit": "person"
+    },
+    "302052P1": {
+      "amount": 118,
       "currency": "USD",
       "unit": "person"
     },

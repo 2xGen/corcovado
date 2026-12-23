@@ -429,6 +429,7 @@ export function StationCompareGuide() {
               'Rustic refuge accommodation',
               ...(combinedTour.price ? [`From ${formatTripPrice(combinedTour.price.amount)} per person`] : []),
             ]} />
+            <AffiliateNote />
             <TourCollection entries={[combinedTour]} placement="compare-combined" />
           </article>
         )}

@@ -23,6 +23,8 @@ const facts: Record<string, ListingFacts> = {
   '364476P5': { lunch: true },
   '86152P1': { lunch: true, format: 'Shared tour' },
   '46340P3': { lunch: true, snorkelingGear: true, format: 'Shared tour' },
+  // Viator Partner API listing 302052P1: lunch and snorkeling equipment.
+  '302052P1': { lunch: true, snorkelingGear: true, format: 'Shared tour' },
   '5681497P2': { lunch: true, format: 'Shared tour' },
   '384250P1': { lunch: true, format: 'Shared tour' },
   '370064P1': { parkEntry: true, lunch: true, format: 'Private tour' },

@@ -1,6 +1,6 @@
 # CorcovadoPark.org
 
-Independent, server-rendered Corcovado trip planner. Next.js App Router, TypeScript, local editorial data and owner-supplied stock media. No accounts, public database, runtime Viator API calls or external analytics are required.
+Independent, server-rendered Corcovado trip planner. Next.js App Router, TypeScript, local editorial data and owner-supplied stock media. No accounts, public database or runtime Viator API calls are required. Visitor and page-view counts use Vercel Web Analytics after the site is deployed on Vercel.
 
 ## Run locally
 

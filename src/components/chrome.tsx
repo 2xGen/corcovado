@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { ArrowDownRight, ArrowRight, ArrowUpRight, Compass, MapPin } from 'lucide-react';
+import { affiliateDisclaimer } from '@/lib/disclosure';
 
 function Brand() {
   return (
@@ -51,6 +52,7 @@ export function Footer() {
             <a href="https://www.sinac.go.cr/ES/ac/acosa/pnc/Paginas/default.aspx">Official park information <ArrowUpRight size={14} /></a>
           </nav>
         </div>
+        <p className="footer-disclaimer">{affiliateDisclaimer} <Link href="/about">About & disclosure</Link></p>
         <div className="footer-bottom">
           <span>CorcovadoPark.org · Independent travel planning</span>
           <nav aria-label="Site information"><Link href="/about">About & disclosure</Link><Link href="/privacy">Privacy</Link><Link href="/photo-credits">Photo credits</Link></nav>
