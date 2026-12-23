@@ -2,11 +2,11 @@ import Link from 'next/link';
 import { ArrowDownRight, ArrowRight, ArrowUpRight, Compass, MapPin } from 'lucide-react';
 import { affiliateDisclaimer } from '@/lib/disclosure';
 
-function Brand() {
+function Brand({ tag = 'Independent trip planner' }: { tag?: string }) {
   return (
-    <Link href="/" className="brand" aria-label="CorcovadoPark.org home — Independent trip planner">
+    <Link href="/" className="brand" aria-label={`CorcovadoPark.org home — ${tag}`}>
       <span className="brand-name">Corcovado<span>Park</span><small>.org</small></span>
-      <span className="brand-tag">Independent trip planner</span>
+      <span className="brand-tag">{tag}</span>
     </Link>
   );
 }
@@ -15,7 +15,7 @@ export function Header() {
   return (
     <header className="site-header">
       <div className="wrap header-inner">
-        <Brand />
+        <Brand tag="Explore · Plan · Experience" />
         <nav className="main-nav" aria-label="Main navigation">
           <Link href="/stations">Ranger stations</Link>
           <Link href="/from">Where to start</Link>

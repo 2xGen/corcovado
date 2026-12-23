@@ -12,7 +12,17 @@ export function pageMetadata(title: string, pageDescription: string, path: strin
     description: pageDescription,
     alternates: { canonical: url },
     ...(noindex ? { robots: { index: false, follow: true } } : {}),
-    openGraph: { type: 'website', siteName: name, title, description: pageDescription, url, images: [socialImage] },
+    openGraph: { type: 'website', siteName: name, locale: 'en_US', title, description: pageDescription, url, images: [socialImage] },
+    twitter: { card: 'summary_large_image', title, description: pageDescription, images: [socialImage] },
+  };
+}
+
+export function notFoundMetadata(title: string, pageDescription: string): Metadata {
+  return {
+    title,
+    description: pageDescription,
+    robots: { index: false, follow: true },
+    openGraph: { type: 'website', siteName: name, locale: 'en_US', title, description: pageDescription, images: [socialImage] },
     twitter: { card: 'summary_large_image', title, description: pageDescription, images: [socialImage] },
   };
 }
