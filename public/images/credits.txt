@@ -1,0 +1,23 @@
+Corcovado stock media
+
+These are optimized copies of illustrative stock images supplied for this site.
+The listing photos in the tour catalog and on the San Pedrillo and Uvita guides
+are separate and come from operators via the Viator Partner API.
+
+Web asset                         Original stock filename
+corcovado-coast.webp / social.jpg  corcovado park ocean from above.jpg
+corcovado-rainforest.webp          corcovado.jpg
+sierpe-river.webp                  sierpe-river.jpg (Bernard Gagnon, CC0, Wikimedia Commons: File:Sierpe River, Costa Rica.jpg)
+uvita-whale-tail.webp              uvita-whale-tail.jpg (Mariordo / Mario Roberto Durán Ortiz, CC BY-SA 4.0, Wikimedia Commons: File:Punta Uvita CRI 07 2016 7474.jpg; resized and converted to WebP)
+sirena-station.webp                sirena ranger station.png
+san-pedrillo-station.webp          san pedrillo ranger station corcovado.png
+cano-island.webp                   Cano Island costa rica drake bay.png
+bairds-tapir.webp                  Bairds tapir.jpg
+humpback-whales.webp               Humpback whales.jpg
+northern-tamandua.webp             Northern tamandua.jpg
+scarlet-macaw.webp                 one more image of a parrot.jpg
+scarlet-macaws.webp                parrots in the tree.jpg
+puma.webp                          puma.jpg
+silky-anteater.webp                silky anteater.jpg
+squirrel-monkeys.webp              squirrel monkeys.jpg
+white-faced-capuchin.webp          white-faced capuchin.jpg

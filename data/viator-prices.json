@@ -1,0 +1,110 @@
+{
+  "checkedAt": "2026-12-23T10:32:40.296Z",
+  "prices": {
+    "46340P1": {
+      "amount": 110,
+      "currency": "USD",
+      "unit": "person"
+    },
+    "245350P2": {
+      "amount": 125,
+      "currency": "USD",
+      "unit": "person"
+    },
+    "324609P1": {
+      "amount": 170,
+      "currency": "USD",
+      "unit": "person"
+    },
+    "46340P2": {
+      "amount": 365,
+      "currency": "USD",
+      "unit": "person"
+    },
+    "364476P5": {
+      "amount": 160,
+      "currency": "USD",
+      "unit": "person"
+    },
+    "86152P1": {
+      "amount": 170,
+      "currency": "USD",
+      "unit": "person"
+    },
+    "245350P1": {
+      "amount": 399,
+      "currency": "USD",
+      "unit": "person"
+    },
+    "46340P3": {
+      "amount": 95,
+      "currency": "USD",
+      "unit": "person"
+    },
+    "5681497P2": {
+      "amount": 110,
+      "currency": "USD",
+      "unit": "person"
+    },
+    "384250P1": {
+      "amount": 375,
+      "currency": "USD",
+      "unit": "person"
+    },
+    "370064P1": {
+      "amount": 125,
+      "currency": "USD",
+      "unit": "person"
+    },
+    "46340P8": {
+      "amount": 365,
+      "currency": "USD",
+      "unit": "person"
+    },
+    "46340P7": {
+      "amount": 140,
+      "currency": "USD",
+      "unit": "person"
+    },
+    "473756P5": {
+      "amount": 150,
+      "currency": "USD",
+      "unit": "person"
+    },
+    "86152P18": {
+      "amount": 195,
+      "currency": "USD",
+      "unit": "person"
+    },
+    "412886P2": {
+      "amount": 175,
+      "currency": "USD",
+      "unit": "person"
+    },
+    "5606772P6": {
+      "amount": 160,
+      "currency": "USD",
+      "unit": "person"
+    },
+    "245350P6": {
+      "amount": 375,
+      "currency": "USD",
+      "unit": "person"
+    },
+    "5492748P2": {
+      "amount": 156.75,
+      "currency": "USD",
+      "unit": "person"
+    },
+    "5622971P4": {
+      "amount": 175,
+      "currency": "USD",
+      "unit": "person"
+    },
+    "5622971P7": {
+      "amount": 165,
+      "currency": "USD",
+      "unit": "person"
+    }
+  }
+}

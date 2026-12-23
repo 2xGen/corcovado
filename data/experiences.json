@@ -1,0 +1,170 @@
+[
+  {
+    "id": "drake-sirena-day", "viatorCode": "46340P1", "title": "Sirena wildlife walk from Drake Bay", "origin": "drake-bay", "stations": ["sirena"], "length": "day", "nightsInPark": 0, "sleep": "Day trip", "approach": "Boat to Sirena, then a guided walk", "focus": ["wildlife"], "image": "wildlife",
+    "description": "Take a boat from Drake Bay and spend the walking portion in Sirena’s lowland forest. Pick this route for a wildlife-focused outing without an overland trek.",
+    "confirm": "Exact meeting beach, wet boarding, trail pace and what the price includes.",
+    "supplier": "Pacheco Tours", "price": { "amount": 110, "source": "https://www.indefiniteadventure.com/corcovado-national-park-sirena-station-with-lunch-from-drake-bay/", "checked": "2026-12-22" },
+    "url": "https://www.viator.com/tours/Drake-Bay/Corcovado-Sirena-Station/d762-46340P1"
+  },
+  {
+    "id": "drake-san-pedrillo", "viatorCode": "245350P2", "title": "San Pedrillo forest hike from Drake Bay", "origin": "drake-bay", "stations": ["san-pedrillo"], "length": "day", "nightsInPark": 0, "sleep": "Day trip", "approach": "Boat to San Pedrillo, then a forest hike", "focus": ["hiking"], "image": "sanPedrillo",
+    "description": "Choose San Pedrillo when the rainforest walk is the main event. Ask which trails the guide plans to use before comparing it with a Sirena wildlife walk.",
+    "confirm": "Trail surface and length, stream crossings, landing conditions and the actual route on your date.",
+    "supplier": "Top Trails Corcovado", "price": { "amount": 125, "source": "https://www.indefiniteadventure.com/full-day-adventure-in-corcovado-national-park-from-drake-bay/", "checked": "2026-12-22" },
+    "url": "https://www.viator.com/tours/Drake-Bay/FULL-DAY-CORCOVADO-San-Pedrillo-Station/d762-245350P2"
+  },
+  {
+    "id": "puerto-sirena-day", "viatorCode": "324609P1", "title": "Sirena by boat from Puerto Jiménez", "origin": "puerto-jimenez", "stations": ["sirena"], "length": "day", "nightsInPark": 0, "sleep": "Day trip", "approach": "Boat approach rather than the Carate trail", "focus": ["wildlife", "convenience"], "image": "sirena",
+    "description": "Approach Sirena from Puerto Jiménez without the long hike in from La Leona. You still need to get ashore and walk the park trails.",
+    "confirm": "Meeting point, landing assistance and the selected option’s total.",
+    "supplier": "Corcovado Wild Tours", "price": null,
+    "url": "https://www.viator.com/tours/Puerto-Jimenez/Corcovado-Adventures-Hikes-in-Costa-Rica/d23316-324609P1"
+  },
+  {
+    "id": "drake-sirena-overnight", "viatorCode": "46340P2", "title": "One night at Sirena from Drake Bay", "origin": "drake-bay", "stations": ["sirena"], "length": "overnight", "nightsInPark": 1, "sleep": "Shared bunks at Sirena Ranger Station", "approach": "Boat approach from Drake Bay", "focus": ["wildlife"], "image": "sirena",
+    "description": "Sleep inside the park in the station’s shared accommodation. Consider it for the extra time in the forest, not for private-room comfort.",
+    "confirm": "That a bunk and park admission are both confirmed, plus meals, bedding and refund terms.",
+    "supplier": "Pacheco Tours", "price": { "amount": 365, "source": "https://corcovadonationalpark.tours/tours/corcovado-national-park-2d-1n-sleep-inside-the-park-at-sirena-station-drake-bay", "checked": "2026-12-22" },
+    "url": "https://www.viator.com/tours/Drake-Bay/Sirena-Overnight-1-night-2-days/d762-46340P2"
+  },
+  {
+    "id": "uvita-san-pedrillo", "viatorCode": "364476P5", "title": "San Pedrillo hike with Pacific Expeditions", "origin": "uvita", "stations": ["san-pedrillo"], "length": "day", "nightsInPark": 0, "sleep": "Day trip", "approach": "Meet at the Uvita office and board at Marino Ballena", "focus": ["hiking", "convenience"], "image": "sanPedrillo",
+    "description": "Pacific Expeditions lists a roughly 90-minute boat ride each way, with three to three and a half hours of guided walking and lunch at San Pedrillo.",
+    "confirm": "The office check-in time, boarding conditions and minimum group size to run.",
+    "supplier": "Pacific Expeditions CR", "price": { "amount": 160, "source": "https://corcovadonationalpark.tours/tours/san-pedrillo-ranger-station-day-hike-in-corcovado-national-park", "checked": "2026-12-22" },
+    "url": "https://www.viator.com/tours/Central-Pacific/Full-Day-Tour-in-Corcovado-National-Park/d4139-364476P5"
+  },
+  {
+    "id": "sierpe-park-day", "viatorCode": "86152P1", "title": "Corcovado day trip directly from Sierpe", "origin": "sierpe", "stations": ["san-pedrillo"], "stationMayVary": true, "length": "day", "nightsInPark": 0, "sleep": "Day trip", "approach": "Tour boat via the Térraba–Sierpe wetlands", "focus": ["convenience"], "image": "coast",
+    "description": "A park excursion that starts in Sierpe, not the passenger shuttle to Drake Bay. The listing describes San Pedrillo, but a traveler reported a different station.",
+    "confirm": "The station assigned to your departure, the departure dock, and how changes affect rebooking.",
+    "supplier": "Costa Rica Te Enamora", "price": { "amount": 170, "source": "https://www.viator.com/en-GB/tours/Sierpe/Tour-To-Corcovado-National-Park-By-Costa-Rica-Te-Enamora/d51432-86152P1", "checked": "2026-12-22" },
+    "url": "https://www.viator.com/en-GB/tours/Sierpe/Tour-To-Corcovado-National-Park-By-Costa-Rica-Te-Enamora/d51432-86152P1"
+  },
+  {
+    "id": "la-leona-day", "viatorCode": "433665P5", "title": "La Leona coastal hike via Carate", "origin": "puerto-jimenez", "stations": ["la-leona"], "length": "day", "nightsInPark": 0, "sleep": "Day trip", "approach": "Carate approach, followed by a walk", "focus": ["hiking"], "image": "coast",
+    "description": "A coastal walking alternative to a Sirena boat excursion. This is a La Leona day trip, not a through-hike to Sirena.",
+    "confirm": "Carate transport, turn-around point, walking conditions and included food or water.",
+    "supplier": "Corcovado Wild Tours", "price": { "amount": 190, "source": "https://corcovadonationalpark.tours/tours/corcovado-day-tour-from-puerto-jimenez-la-leona-entrance-waterfall-typical-lunch", "checked": "2026-12-22" },
+    "url": "https://www.viator.com/tours/Puerto-Jimenez/Corcovado-National-Park-LA-LEONA-Ranger-Station-Full-Day-Tour/d23316-433665P5"
+  },
+  {
+    "id": "two-stations-refuge", "viatorCode": "245350P1", "title": "Sirena and San Pedrillo with a refuge night", "origin": "drake-bay", "stations": ["sirena", "san-pedrillo"], "length": "overnight", "nightsInPark": 0, "sleep": "Refuge lodging, not a Sirena bunk", "approach": "Two-station itinerary with boat and trail sections", "focus": ["wildlife", "hiking"], "image": "forest",
+    "description": "Walk Sirena’s flatter trails first, then take a boat to San Pedrillo for rougher terrain and a refuge night. Hike toward Los Planes on day two before transferring back to Drake Bay.",
+    "confirm": "The refuge location, walking distances and return transfer. This is not a Sirena bunk stay.",
+    "supplier": "Top Trails Corcovado", "price": { "amount": 399, "source": "https://www.indefiniteadventure.com/2-day-tour-in-corcovado-sirena-and-san-pedrillo-stations/", "checked": "2026-12-22" },
+    "url": "https://www.viator.com/tours/Drake-Bay/Tour-de-2-Dias-en-Corcovado-Estaciones-Sirena-y-San-Pedrillo/d762-245350P1"
+  },
+  {
+    "id": "sierpe-osa-package", "viatorCode": "290671P5", "title": "Four days in Drake Bay, Corcovado and Caño", "origin": "sierpe", "stations": ["sirena", "cano-island"], "length": "multi", "nightsInPark": 0, "sleep": "Drake Bay lodging, not a night inside the park", "approach": "Package with Sierpe pickup or Drake Bay airport option", "focus": ["family", "wildlife", "convenience"], "image": "cano",
+    "description": "Pair a Sirena visit with a separate Caño Island outing and lodging in Drake Bay. The appeal is bundling the two destinations, not staying inside Corcovado.",
+    "confirm": "Pickup variant, room and age fit, snorkeling requirements, minimum group and permit inclusions.",
+    "supplier": null, "price": { "amount": 815, "source": "https://corcovadonationalpark.tours/tours/4-day-family-jungle-snorkel-trip-corcovado-cano-island", "checked": "2026-12-22" },
+    "url": "https://www.viator.com/tours/Sierpe/4-Days-Drake-bay-Cano-Island-and-Corcovado-tour-package/d51432-290671P5"
+  },
+  {
+    "id": "drake-cano-snorkeling", "viatorCode": "302052P1", "title": "Caño Island snorkeling from Drake Bay", "origin": "drake-bay", "stations": ["cano-island"], "length": "day", "nightsInPark": 0, "sleep": "Day trip", "approach": "Boat from Drake Bay to the Caño Island marine reserve", "focus": ["wildlife"], "image": "cano",
+    "description": "Trade the forest trails for guided snorkeling off Caño Island. This outing visits the marine reserve, not Corcovado National Park.",
+    "confirm": "Meeting beach, reserve admission, swimming and age requirements, sea conditions and exact price.",
+    "supplier": "Yemanyá Expeditions", "price": null,
+    "url": "https://www.viator.com/tours/Drake-Bay/Snorkeling-Tour-in-Cano-Island-with-Lunch/d762-302052P1"
+  },
+  {
+    "id": "drake-cano-pacheco", "viatorCode": "46340P3", "title": "Caño Island snorkeling with lunch", "origin": "drake-bay", "stations": ["cano-island"], "length": "day", "nightsInPark": 0, "sleep": "Day trip", "approach": "Boat from Drake Bay to the Caño Island marine reserve", "focus": ["wildlife"], "image": "cano",
+    "description": "A Drake Bay outing for travelers who want to spend the day on the water. Pacheco lists snorkeling gear and lunch, so compare the swimming conditions and pace with other boats before picking a departure.",
+    "confirm": "Reserve entry, gear sizes, swimming requirements and the plan if sea conditions change.",
+    "supplier": "Pacheco Tours", "price": null,
+    "url": "https://www.viator.com/tours/Drake-Bay/Snorkeling-Tour-in-Cano-Island-with-Lunch-included/d762-46340P3"
+  },
+  {
+    "id": "drake-sirena-jacamar", "viatorCode": "5681497P2", "title": "Sirena wildlife walk with Jacamar", "origin": "drake-bay", "stations": ["sirena"], "length": "day", "nightsInPark": 0, "sleep": "Day trip", "approach": "Boat from Drake Bay, followed by a guided walk", "focus": ["wildlife"], "image": "capuchin",
+    "description": "A Sirena day trip with a certified guide, boat ride and lunch listed together. Compare group size and time on the trails if wildlife viewing is your first priority.",
+    "confirm": "Which park ticket is included, the meeting beach and how much walking time to expect.",
+    "supplier": "Jacamar Corcovado Drake Bay", "price": null,
+    "url": "https://www.viator.com/tours/Drake-Bay/Corcovado-Sirena-Station-Guided-Wildlife-Tour-from-Drake-Bay/d762-5681497P2"
+  },
+  {
+    "id": "drake-sirena-info-center", "viatorCode": "384250P1", "title": "Sirena overnight with Corcovado Info Center", "origin": "drake-bay", "stations": ["sirena"], "length": "overnight", "nightsInPark": 1, "sleep": "Shared bunk at Sirena Ranger Station", "approach": "Round-trip boat from Drake Bay to Sirena", "focus": ["wildlife", "hiking"], "image": "sirena",
+    "description": "Stay in a Sirena bunk and get back on the trails in the early morning. The operator describes a guided walk on each day and meals at the station.",
+    "confirm": "Your bunk and park entry, whether tax is extra, and whether you need to check in the day before.",
+    "supplier": "Corcovado Info Center", "price": null,
+    "url": "https://www.viator.com/tours/Drake-Bay/Corcovado-Sirena-Station-One-Day-Tour/d762-384250P1"
+  },
+  {
+    "id": "drake-sirena-gitana-private", "viatorCode": "370064P1", "title": "Private Sirena day tour with Gitana", "origin": "drake-bay", "stations": ["sirena"], "length": "day", "nightsInPark": 0, "sleep": "Day trip", "approach": "Transfer from Drake Bay, then a guided Sirena walk", "focus": ["wildlife", "convenience"], "image": "macaw",
+    "description": "A private Sirena option with a spotting scope, park entry and lunch listed. It’s worth comparing if you’d prefer a guide for your own party.",
+    "confirm": "What is private, including the boat, and the total for your party. Viator lists per-person pricing.",
+    "supplier": "Gitana Adventure Corcovado", "price": null,
+    "url": "https://www.viator.com/tours/Drake-Bay/Private-Tour-at-Sirena-Station-in-Corcovado/d762-370064P1"
+  },
+  {
+    "id": "puerto-sirena-pacheco-overnight", "viatorCode": "46340P8", "title": "Sirena overnight from Puerto Jiménez", "origin": "puerto-jimenez", "stations": ["sirena"], "length": "overnight", "nightsInPark": 1, "sleep": "Shared bunk at Sirena Ranger Station", "approach": "Boat approach from the Puerto Jiménez public pier", "focus": ["wildlife"], "image": "sirena",
+    "description": "An overnight option for travelers based on the Golfo Dulce side. Start early at the Puerto Jiménez pier and spend the night at Sirena instead of returning the same afternoon.",
+    "confirm": "That your Viator option includes the station bunk, park entry and both boat legs.",
+    "supplier": "Pacheco Tours", "price": null,
+    "url": "https://www.viator.com/tours/Puerto-Jimenez/2-Days-1-Night-in-Corcovado-Sirena-From-Puerto-Jimenez/d23316-46340P8"
+  },
+  {
+    "id": "puerto-sirena-pacheco-day", "viatorCode": "46340P7", "title": "Sirena by boat with Pacheco Tours", "origin": "puerto-jimenez", "stations": ["sirena"], "length": "day", "nightsInPark": 0, "sleep": "Day trip", "approach": "Boat from Puerto Jiménez to Sirena, then a guided walk", "focus": ["wildlife", "convenience"], "image": "squirrelMonkeys",
+    "description": "A same-day Sirena trip with lunch and a guide listed. Compare it with other Puerto Jiménez boats on group size, pier logistics and the time you’ll have ashore.",
+    "confirm": "The pier, boarding conditions, and which transport and park fees your option covers.",
+    "supplier": "Pacheco Tours", "price": null,
+    "url": "https://www.viator.com/tours/Puerto-Jimenez/Corcovado-Sirena-Station-with-lunch-from-Puerto-Jimenez-by-boat/d23316-46340P7"
+  },
+  {
+    "id": "sierpe-sirena-dreams", "viatorCode": "473756P5", "title": "Sirena day trip with Dreams Corcovado", "origin": "sierpe", "stations": ["sirena"], "length": "day", "nightsInPark": 0, "sleep": "Day trip", "approach": "Boat from Sierpe via the mangroves and Pacific coast", "focus": ["wildlife"], "image": "coast",
+    "description": "Go straight from Sierpe to Sirena without an overnight in Drake Bay. The operator lists a mangrove boat ride as part of the itinerary, so expect a longer travel day.",
+    "confirm": "The Sierpe dock, time on Sirena’s trails and what happens if sea conditions change.",
+    "supplier": "Dreams Corcovado", "price": null,
+    "url": "https://www.viator.com/tours/Sierpe/Sirena-Day-Tour-Corcovado-National-Park-from-Sierpe/d51432-473756P5"
+  },
+  {
+    "id": "sierpe-sirena-te-enamora", "viatorCode": "86152P18", "title": "Sirena day trip with Costa Rica Te Enamora", "origin": "sierpe", "stations": ["sirena"], "length": "day", "nightsInPark": 0, "sleep": "Day trip", "approach": "Boat from Sierpe to Sirena, followed by a guided hike", "focus": ["wildlife"], "image": "coast",
+    "description": "This operator’s Sirena-specific day trip is separate from its other Corcovado outing. The listing names park entry, a guide and lunch as inclusions.",
+    "confirm": "That checkout shows the Sirena day trip, the departure dock and the exact itinerary.",
+    "supplier": "Costa Rica Te Enamora", "price": null,
+    "url": "https://www.viator.com/tours/Sierpe/Private-Transfer-Uvita-AirPort/d51432-86152P18"
+  },
+  {
+    "id": "uvita-san-pedrillo-marino-ballena", "viatorCode": "412886P2", "title": "San Pedrillo day trip with Marino Ballena Tours", "origin": "uvita", "stations": ["san-pedrillo"], "length": "day", "nightsInPark": 0, "sleep": "Day trip", "approach": "Boat from Playa Uvita to San Pedrillo", "focus": ["hiking", "convenience"], "image": "sanPedrillo",
+    "description": "Board at Playa Uvita for a Pacific crossing and a guided walk at San Pedrillo. The operator lists about three and a half hours of walking, plus park entry and lunch.",
+    "confirm": "The office meeting point, how to get to the boat and what trail the guide expects to use.",
+    "supplier": "Marino Ballena Tours and Info", "price": null,
+    "url": "https://www.viator.com/tours/Central-Pacific/Corcovado-National-Park-San-Pedrillo-Station-from-Uvita/d4139-412886P2"
+  },
+  {
+    "id": "uvita-san-pedrillo-ballena-aventura", "viatorCode": "5606772P6", "title": "San Pedrillo hike with Ballena Aventura", "origin": "uvita", "stations": ["san-pedrillo"], "length": "day", "nightsInPark": 0, "sleep": "Day trip", "approach": "Meet in Bahía Ballena and board at Marino Ballena", "focus": ["hiking", "wildlife"], "image": "coast",
+    "description": "A guided San Pedrillo hike from Uvita with park entry and lunch listed. The boat leg may include whale watching in season; sightings are not guaranteed.",
+    "confirm": "The Uvita office meeting point and whether your date includes whale watching or a waterfall stop.",
+    "supplier": "Ballena Aventura", "price": null,
+    "url": "https://www.viator.com/tours/Playa-Hermosa/Corcovado-National-Park-Tour-Whale-Watching-and-San-Pedrillo/d24946-5606772P6"
+  },
+  {
+    "id": "drake-san-pedrillo-wild-expedition", "viatorCode": "245350P6", "title": "Two-day San Pedrillo Wild Expedition", "origin": "drake-bay", "stations": ["san-pedrillo"], "length": "overnight", "nightsInPark": 0, "sleep": "Rustic jungle refuge near the park boundary", "approach": "Boat from Drake Bay, hike toward Los Planes, then return by 4×4", "focus": ["hiking", "wildlife"], "image": "forest",
+    "description": "A longer trek over uneven forest trails. Start with a beach landing, stay in a rustic refuge and hike toward Los Planes the next morning.",
+    "confirm": "Distances on your date, river crossings, refuge facilities and the 4×4 return.",
+    "supplier": "Top Trails Corcovado", "price": null,
+    "url": "https://www.viator.com/tours/Drake-Bay/2-Day-Corcovad-Tour-of-the-San-Pedrillo-Wild-Expedition/d762-245350P6"
+  },
+  {
+    "id": "uvita-san-pedrillo-costa-ballena", "viatorCode": "5492748P2", "title": "San Pedrillo or Campanario with Costa Ballena Explore", "origin": "uvita", "stations": ["san-pedrillo"], "stationMayVary": true, "length": "day", "nightsInPark": 0, "sleep": "Day trip", "approach": "Boat from Marino Ballena to the assigned trail area", "focus": ["hiking"], "image": "forest",
+    "description": "This Uvita day trip usually uses San Pedrillo. The operator may substitute Campanario if San Pedrillo permits are unavailable or park rules prevent entry.",
+    "confirm": "Your assigned route and what rebooking options you have if San Pedrillo is unavailable.",
+    "supplier": "Costa Ballena Explore", "price": null,
+    "url": "https://www.viator.com/tours/Central-Pacific/Hike-in-Corcovado-National-Park/d4139-5492748P2"
+  },
+  {
+    "id": "uvita-san-pedrillo-bahia-aventuras", "viatorCode": "5622971P4", "title": "San Pedrillo day trip with Bahía Aventuras", "origin": "uvita", "stations": ["san-pedrillo"], "length": "day", "nightsInPark": 0, "sleep": "Day trip", "approach": "Check in at Bahía Ballena for the boat to San Pedrillo", "focus": ["hiking", "convenience"], "image": "sanPedrillo",
+    "description": "A full-day Corcovado outing focused on San Pedrillo, with a naturalist guide, park entry and lunch listed.",
+    "confirm": "The check-in pin near the La Flor de Bahía school, boarding conditions and planned walking time.",
+    "supplier": "Bahía Aventuras", "price": null,
+    "url": "https://www.viator.com/tours/Central-Pacific/Tour-de-un-dia-al-Parque-Nacional-Corcovado-desde-Uvita/d4139-5622971P4"
+  },
+  {
+    "id": "uvita-cano-bahia-aventuras", "viatorCode": "5622971P7", "title": "Caño Island snorkeling from Uvita", "origin": "uvita", "stations": ["cano-island"], "length": "day", "nightsInPark": 0, "sleep": "Day trip", "approach": "Boat from Playa Uvita to the Caño Island Biological Reserve", "focus": ["wildlife"], "image": "cano",
+    "description": "Bahía Aventuras describes two snorkeling sessions, with equipment and lunch included. This is a separate marine reserve outing, not a Corcovado park hike.",
+    "confirm": "Reserve fees in your option, swimming requirements, the minimum group size and the plan if sea conditions change.",
+    "supplier": "Bahía Aventuras", "price": null,
+    "url": "https://www.viator.com/tours/Central-Pacific/Cano-Island-Snorkeling-Tour-From-Uvita/d4139-5622971P7"
+  }
+]
