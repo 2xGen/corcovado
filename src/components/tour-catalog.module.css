@@ -81,7 +81,7 @@
 .tile p + p { margin-top: 8px; }
 .tile ul { padding-left: 19px; }
 .tile :global(.text-link) { margin-top: 9px; }
-.tableScroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 9px; background: #fff; }
+.tableScroll { width: 100%; max-width: 100%; overflow-x: auto; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; border: 1px solid var(--line); border-radius: 9px; background: #fff; }
 .table { width: 100%; border-collapse: collapse; text-align: start; font-size: .88rem; }
 .table :is(th, td) { padding: 9px 12px; text-align: start; border-bottom: 1px solid var(--line); }
 .table th { background: #eaf2eb; color: #174b35; }

@@ -163,12 +163,26 @@
 }
 @media (max-width: 700px) {
   .horizontal { grid-template-areas: "photo" "body" "checkout" "details"; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr auto auto; }
-  .horizontal .photo { aspect-ratio: 4 / 3; min-height: unset; border-radius: 14px 14px 0 0; }
+  .horizontal .photo, .grid .photo { aspect-ratio: 16 / 10; min-height: unset; border-radius: 14px 14px 0 0; }
   .horizontal .checkout { border-left: 0; background: #fff; padding: 0 var(--tour-pad) 6px; border-radius: 0; }
   .horizontal .secondary { justify-content: space-between; }
   .horizontal .details { border-top: 1px solid var(--tour-line); }
   .horizontal .details summary { width: auto; justify-content: space-between; }
   .compactCollection { grid-template-columns: minmax(0, 1fr); }
+  .compact {
+    grid-template-areas: "photo" "body" "checkout";
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto auto;
+    gap: 0;
+    padding: 0;
+  }
+  .compact .photo { aspect-ratio: 16 / 10; border-radius: 14px 14px 0 0; }
+  .compact .photoCredit { font-size: .65rem; bottom: 8px; right: 8px; }
+  .compact .body { padding: 14px 14px 8px; gap: 6px; }
+  .compact .title { font-size: 1.12rem; }
+  .compact .checkout { padding: 0 14px 12px; }
+  .compact .rate strong { font-size: 1.45rem; }
+  .compact .ratingSource { display: inline; }
 }
 @media (max-width: 560px) {
   .gridCollection { grid-template-columns: minmax(0, 1fr); }

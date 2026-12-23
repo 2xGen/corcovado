@@ -44,13 +44,15 @@ export function ParkPrices() {
         <p>Compare group size, time in the park and what’s included before choosing a trip.</p>
         <GuideLink href="/tours">Compare Corcovado tours and prices</GuideLink>
       </div>
-      {!!prices.rows.length && <table className="home-price-table">
-        <caption>Indicative prices from selected listings. These are not official park entrance fees; check your dates and group size before booking.</caption>
-        <thead><tr><th scope="col">Experience</th><th scope="col">USD per person</th></tr></thead>
-        <tbody>
-          {prices.rows.map(({ label, value }) => <tr key={label}><th scope="row">{label}</th><td>{value}</td></tr>)}
-        </tbody>
-      </table>}
+      {!!prices.rows.length && <div className="station-table-wrap">
+        <table className="home-price-table">
+          <caption>Indicative prices from selected listings. These are not official park entrance fees; check your dates and group size before booking.</caption>
+          <thead><tr><th scope="col">Experience</th><th scope="col">USD per person</th></tr></thead>
+          <tbody>
+            {prices.rows.map(({ label, value }) => <tr key={label}><th scope="row">{label}</th><td>{value}</td></tr>)}
+          </tbody>
+        </table>
+      </div>}
     </section>
   );
 }

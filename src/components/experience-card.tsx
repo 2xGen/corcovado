@@ -15,7 +15,7 @@ import styles from './tour-card.module.css';
 const sizes: Record<TourCardVariant, string> = {
   grid: '(max-width: 560px) calc(100vw - 28px), (max-width: 980px) 46vw, (max-width: 1288px) 31vw, 390px',
   horizontal: '(max-width: 700px) calc(100vw - 36px), (max-width: 1288px) 28vw, 355px',
-  compact: '(max-width: 560px) 110px, 135px',
+  compact: '(max-width: 700px) calc(100vw - 28px), 135px',
 };
 
 function labelFor(entry: Experience) {
