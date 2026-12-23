@@ -43,6 +43,42 @@ test('budget matching accepts imported USD per-person prices only', () => {
   assert.equal(pickExperiences(options, readPreferences({})).interestMatches.length, 3);
 });
 
+test('planner falls back to closest catalog routes instead of an empty shortlist', () => {
+  const multi = pickExperiences(catalog, readPreferences({ base: 'drake-bay', time: 'multi', interest: 'hiking', budget: '300-500' }));
+  assert.equal(multi.interestMatches.length + multi.otherRoutes.length + multi.checkBudget.length, 0);
+  assert.ok(multi.closestLength.length > 0);
+  assert.ok(multi.closestLength.every(({ origin, length }) => origin === 'drake-bay' && length === 'overnight'));
+  assert.ok(multi.closestLength[0].focus.includes('hiking'));
+  assert.deepEqual(multi.closestBase.map(({ id }) => id), ['sierpe-osa-package']);
+
+  const pricedDay = catalog
+    .filter(({ origin, length, stations }) => origin === 'drake-bay' && length === 'day' && !(stations.length === 1 && stations[0] === 'cano-island'))
+    .map((entry) => ({ ...entry, price: { amount: entry.id === 'drake-san-pedrillo' ? 125 : 110, currency: 'USD', unit: 'person' } }));
+  const budget = pickExperiences(pricedDay, readPreferences({ base: 'drake-bay', time: 'day', interest: 'hiking', budget: '300-500' }));
+  assert.equal(budget.interestMatches.length + budget.otherRoutes.length + budget.checkBudget.length, 0);
+  assert.ok(budget.closestBudget.length > 0);
+  assert.ok(budget.closestBudget.every(({ origin, length }) => origin === 'drake-bay' && length === 'day'));
+  assert.equal(budget.closestBudget[0].id, 'drake-san-pedrillo');
+
+  const uvitaOvernight = pickExperiences(catalog, readPreferences({ base: 'uvita', time: 'overnight', interest: 'hiking' }));
+  assert.ok(uvitaOvernight.closestLength.every(({ origin, length }) => origin === 'uvita' && length === 'day'));
+  assert.ok(uvitaOvernight.closestBase.every(({ origin, length }) => origin !== 'uvita' && length === 'overnight'));
+  assert.ok(uvitaOvernight.closestBase.some(({ origin }) => origin === 'drake-bay'));
+});
+
+test('every planner preference combination returns at least one park route', () => {
+  const bases = ['any', 'drake-bay', 'puerto-jimenez', 'sierpe', 'uvita', 'uvita-or-sierpe'];
+  const times = ['any', 'day', 'overnight', 'multi'];
+  const interests = ['wildlife', 'family', 'hiking', 'convenience'];
+  const budgets = ['any', 'under150', '150-300', '300-500', '500-plus'];
+  for (const base of bases) for (const time of times) for (const interest of interests) for (const budget of budgets) {
+    const result = pickExperiences(catalog, readPreferences({ base, time, interest, budget }));
+    const shown = result.interestMatches.length + result.otherRoutes.length + result.checkBudget.length
+      + result.closestBudget.length + result.closestLength.length + result.closestBase.length;
+    assert.ok(shown > 0, `${base} ${time} ${interest} ${budget}`);
+  }
+});
+
 test('an overnight refuge is not a night inside Sirena', () => {
   const result = pickExperiences(catalog, readPreferences({ base: 'drake-bay', time: 'overnight', interest: 'wildlife' }));
   assert.equal(result.interestMatches.find(({ id }) => id === 'drake-sirena-overnight').nightsInPark, 1);

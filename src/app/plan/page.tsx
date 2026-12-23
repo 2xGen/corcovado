@@ -17,8 +17,16 @@ export default async function PlanPage({ searchParams }: { searchParams: Promise
   const query = await searchParams;
   const submitted = ['base', 'time', 'interest', 'budget'].some((key) => key in query);
   const preferences = readPreferences(query);
-  const { interestMatches, otherRoutes, checkBudget, nearby, matchingBaseAndTime } = pickExperiences(experiences, preferences);
+  const { interestMatches, otherRoutes, checkBudget, nearby, closestBudget, closestLength, closestBase } = pickExperiences(experiences, preferences);
   const base = preferences.base === 'any' ? 'Any departure' : preferences.base === 'uvita-or-sierpe' ? 'Uvita or Sierpe' : bases[preferences.base];
+  const timeLabel = preferences.time === 'any' ? 'a flexible trip length' : lengths[preferences.time].toLowerCase();
+  const budgetLabel = preferences.budget === 'any' ? 'a flexible budget' : budgets[preferences.budget];
+  const usedFallback = closestBudget.length + closestLength.length + closestBase.length > 0;
+  const fallbackNotes = [
+    closestBudget.length > 0 ? `These ${base === 'Any departure' ? '' : `${base} `}trips keep your departure and trip length, with the closest listed starting prices to ${budgetLabel}.` : '',
+    closestLength.length > 0 ? `${base === 'Any departure' ? 'The selected towns list' : `${base} lists`} ${closestLength.every((entry) => entry.length === closestLength[0].length) ? lengths[closestLength[0].length].toLowerCase() : 'other trip lengths'} as the closest match to ${timeLabel}.` : '',
+    closestBase.length > 0 ? `${preferences.time === 'any' ? 'Other departure towns are' : `${lengths[preferences.time]} listings from other towns are`} shown separately, and each card shows the actual starting town.` : '',
+  ].filter(Boolean);
   return (
     <div className="wrap inner-page">
       <header className="page-intro"><p className="eyebrow"><Compass size={18} /> Personal trip planner</p><h1>{title}</h1><p>{description}</p></header>
@@ -35,13 +43,16 @@ export default async function PlanPage({ searchParams }: { searchParams: Promise
           {interestMatches.length > 0 && <div className="result-group"><h3>Matches your route and interests</h3><TourCollection entries={interestMatches} variant="horizontal" titleTag="h4" placement="planner-matches" /></div>}
           {otherRoutes.length > 0 && <div className="result-group"><h3>Other options from your selected base</h3><p>These fit the departure, time and budget filters, but aren’t tagged for your main priority.</p><TourCollection entries={otherRoutes} variant="horizontal" titleTag="h4" placement="planner-other" /></div>}
           {checkBudget.length > 0 && <div className="result-group"><h3>Check pricing against your budget</h3><p>These match your departure and time, but either don’t have a starting price or aren’t priced in USD per person.</p><TourCollection entries={checkBudget} variant="horizontal" titleTag="h4" placement="planner-check-budget" /></div>}
-          {interestMatches.length === 0 && otherRoutes.length === 0 && checkBudget.length === 0 && (
+          {usedFallback && (
             <div className="notice">
-              <h3>No matching route in this catalog yet</h3>
-              <p>{matchingBaseAndTime ? 'Try a more flexible budget. A listing outside your range has not been silently substituted.' : 'Try a different starting town or allow more time. We haven’t shown routes from elsewhere as if they were local.'}</p>
+              <h3>Closest routes for these preferences</h3>
+              <p>{fallbackNotes.join(' ')}</p>
               <Link className="text-link" href="/tours">Browse the full catalog <ArrowRight size={17} /></Link>
             </div>
           )}
+          {closestBudget.length > 0 && <div className="result-group"><h3>Closest starting prices</h3><p>These keep your departure town and trip length. Check the starting price against {budgetLabel} before booking.</p><TourCollection entries={closestBudget} variant="horizontal" titleTag="h4" placement="planner-closest-budget" /></div>}
+          {closestLength.length > 0 && <div className="result-group"><h3>Closest trip length from {base === 'Any departure' ? 'your search' : base}</h3><p>These keep your departure town. Interest matches are listed first, then the nearest starting prices.</p><TourCollection entries={closestLength} variant="horizontal" titleTag="h4" placement="planner-closest-length" /></div>}
+          {closestBase.length > 0 && <div className="result-group"><h3>{preferences.time === 'any' ? 'Options from other departure towns' : `${lengths[preferences.time]} from other departure towns`}</h3><p>These match the trip length you asked for. Each card shows the actual departure town.</p><TourCollection entries={closestBase} variant="horizontal" titleTag="h4" placement="planner-closest-base" /></div>}
           {nearby.length > 0 && <div className="result-group"><h3>Nearby alternative: Caño Island</h3><p>This outing visits the marine reserve, not Corcovado National Park. Check current prices before comparing budgets.</p><TourCollection entries={nearby} variant="compact" titleTag="h4" placement="planner-nearby" /></div>}
         </section>
       ) : (

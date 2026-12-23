@@ -95,11 +95,57 @@ function budgetAmount(price: Plannable['price']) {
   return price.amount;
 }
 
+const lengthRank = { day: 1, overnight: 2, multi: 3 } as const;
+
+function matchesBase(entry: Pick<Plannable, 'origin'>, base: Preferences['base']) {
+  return base === 'any' || (base === 'uvita-or-sierpe' ? entry.origin === 'uvita' || entry.origin === 'sierpe' : entry.origin === base);
+}
+
+function lengthDistance(requested: Preferences['time'], actual: Length) {
+  return requested === 'any' ? 0 : Math.abs(lengthRank[requested] - lengthRank[actual]);
+}
+
+function budgetDistance(amount: number, budget: Budget | 'any') {
+  if (budget === 'any' || budgetMatches(amount, budget)) return 0;
+  switch (budget) {
+    case 'under150': return amount - 149.99;
+    case '150-300': return amount < 150 ? 150 - amount : amount - 299.99;
+    case '300-500': return amount < 300 ? 300 - amount : amount - 499.99;
+    case '500-plus': return 500 - amount;
+  }
+}
+
+function budgetFit(price: Plannable['price'], budget: Budget | 'any') {
+  const amount = budgetAmount(price);
+  if (budget === 'any' || (amount !== null && budgetMatches(amount, budget))) return 0;
+  if (amount === null) return 1;
+  return 2 + budgetDistance(amount, budget) / 1000;
+}
+
+function rankRoutes<T extends Plannable>(routes: readonly T[], preferences: Preferences) {
+  const preferLonger = preferences.time === 'overnight' || preferences.time === 'multi';
+  return [...routes].sort((left, right) => {
+    const interest = Number(!left.focus.includes(preferences.interest)) - Number(!right.focus.includes(preferences.interest));
+    if (interest) return interest;
+    const length = lengthDistance(preferences.time, left.length) - lengthDistance(preferences.time, right.length);
+    if (length) return length;
+    if (preferences.time !== 'any' && left.length !== right.length) {
+      return preferLonger ? lengthRank[right.length] - lengthRank[left.length] : lengthRank[left.length] - lengthRank[right.length];
+    }
+    return budgetFit(left.price, preferences.budget) - budgetFit(right.price, preferences.budget);
+  });
+}
+
+function nearestLength<T extends Plannable>(routes: readonly T[], time: Preferences['time']) {
+  if (!routes.length || time === 'any') return [...routes];
+  const nearest = Math.min(...routes.map((entry) => lengthDistance(time, entry.length)));
+  return routes.filter((entry) => lengthDistance(time, entry.length) === nearest);
+}
+
 export function pickExperiences<T extends Plannable>(catalog: readonly T[], preferences: Preferences) {
   const { base, time, interest, budget } = preferences;
   const startsAndLengths = catalog.filter((entry) => (
-    (base === 'any' || (base === 'uvita-or-sierpe' ? entry.origin === 'uvita' || entry.origin === 'sierpe' : entry.origin === base)) &&
-    (time === 'any' || time === entry.length)
+    matchesBase(entry, base) && (time === 'any' || time === entry.length)
   ));
   const nearby = startsAndLengths.filter((entry) => {
     const amount = budgetAmount(entry.price);
@@ -113,8 +159,31 @@ export function pickExperiences<T extends Plannable>(catalog: readonly T[], pref
   const interestMatches = options.filter(({ focus }) => focus.includes(interest));
   const otherRoutes = options.filter(({ focus }) => !focus.includes(interest));
   const checkBudget = budget === 'any' ? [] : routes.filter(({ price }) => budgetAmount(price) === null);
+  const parkRoutes = catalog.filter((entry) => !isMarineOnly(entry));
+  const sameBase = parkRoutes.filter((entry) => matchesBase(entry, base));
+  const exactLand = interestMatches.length + otherRoutes.length + checkBudget.length;
+  let closestBudget: T[] = [];
+  let closestLength: T[] = [];
+  let closestBase: T[] = [];
 
-  return { interestMatches, otherRoutes, checkBudget, nearby, matchingBaseAndTime: routes.length };
+  if (!exactLand) {
+    if (routes.length) {
+      closestBudget = rankRoutes(routes, preferences);
+    } else if (sameBase.length) {
+      closestLength = rankRoutes(nearestLength(sameBase, time), preferences);
+      if (time !== 'any') {
+        closestBase = rankRoutes(parkRoutes.filter((entry) => !matchesBase(entry, base) && entry.length === time), preferences);
+      }
+    } else {
+      closestBase = rankRoutes(time === 'any' ? parkRoutes : parkRoutes.filter((entry) => entry.length === time), preferences);
+      if (!closestBase.length) closestBase = rankRoutes(parkRoutes, preferences);
+    }
+  }
+
+  return {
+    interestMatches, otherRoutes, checkBudget, nearby, matchingBaseAndTime: routes.length,
+    closestBudget, closestLength, closestBase,
+  };
 }
 
 export function comparisonIds(query: Query, catalogIds: readonly string[], defaults: readonly string[]) {
